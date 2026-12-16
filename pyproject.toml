@@ -1,0 +1,21 @@
+[project]
+name = "videotoaster"
+version = "1.0.0"
+description = "Canonical pure-Python reference decoder and test suite for Amiga Video Toaster IFF ANIM/ILBM transitions"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+demo = [
+    "numpy>=1.24",
+    "Pillow>=10.0",
+    "pygame>=2.5",
+]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
